@@ -398,3 +398,47 @@ section {
   }
 }
 
+
+/* Search and category filter */
+.search-filter-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 25px 0 35px;
+}
+
+.search-filter-container input,
+.search-filter-container select {
+  padding: 12px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #ffffff;
+  color: #1e293b;
+}
+
+.search-filter-container input {
+  width: 320px;
+  max-width: 100%;
+}
+
+.search-filter-container select {
+  min-width: 180px;
+}
+
+.search-filter-container input:focus,
+.search-filter-container select:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .search-filter-container {
+    flex-direction: column;
+  }
+
+  .search-filter-container input,
+  .search-filter-container select {
+    width: 100%;
+  }
+}

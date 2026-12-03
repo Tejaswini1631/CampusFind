@@ -4,97 +4,173 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="CampusFind helps students report and find lost belongings on campus.">
+
+  <meta
+    name="description"
+    content="CampusFind helps students report and find lost belongings on campus."
+  >
+
   <title>CampusFind | College Lost and Found</title>
+
   <link rel="stylesheet" href="/src/style.css">
 </head>
+
 <body>
 
+  <!-- Header and Navigation -->
   <header class="site-header">
     <nav class="navbar" aria-label="Main navigation">
+
       <a href="#home" class="logo">CampusFind</a>
+
       <ul class="nav-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#browse">Browse Items</a></li>
         <li><a href="#report">Report Item</a></li>
         <li><a href="#about">About</a></li>
       </ul>
+
     </nav>
   </header>
 
   <main>
+
+    <!-- Hero Section -->
     <section id="home" class="hero">
+
       <div class="hero-content">
+
         <p class="hero-tagline">YOUR CAMPUS, CONNECTED</p>
-        <h1>Find What You've Lost.<br>Return What You've Found.</h1>
+
+        <h1>
+          Find What You've Lost.<br>
+          Return What You've Found.
+        </h1>
+
         <p class="hero-description">
           A simple platform to reconnect students with their lost belongings.
           Search for missing items or help someone find theirs.
         </p>
+
         <div class="hero-actions">
           <a href="#browse" class="btn btn-primary">Search Items</a>
           <a href="#report" class="btn btn-secondary">Report an Item</a>
         </div>
+
       </div>
+
     </section>
 
-    
-<section id="browse" class="browse-section">
-  <div class="section-heading">
-    <h2>Browse Lost and Found Items</h2>
-    <p>Explore belongings reported by students on campus.</p>
-  </div>
+    <!-- Browse Items Section -->
+    <section id="browse" class="browse-section">
 
-  <div class="items-container">
-
-    <article class="item-card">
-      <div class="item-image">🎒</div>
-      <div class="item-details">
-        <span class="status lost">Lost</span>
-        <h3>Blue College Bag</h3>
-        <p>Category: Bags</p>
-        <p>Last seen near the library.</p>
+      <div class="section-heading">
+        <h2>Browse Lost and Found Items</h2>
+        <p>Explore belongings reported by students on campus.</p>
       </div>
-    </article>
 
-    <article class="item-card">
-      <div class="item-image">📚</div>
-      <div class="item-details">
-        <span class="status found">Found</span>
-        <h3>Engineering Textbook</h3>
-        <p>Category: Books</p>
-        <p>Found in the classroom.</p>
+      <!-- Search and Category Filter -->
+      <div class="search-filter-container">
+
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search for an item..."
+          aria-label="Search items by name"
+        >
+
+        <select
+          id="categoryFilter"
+          aria-label="Filter items by category"
+        >
+          <option value="all">All Categories</option>
+          <option value="bags">Bags</option>
+          <option value="books">Books</option>
+          <option value="electronics">Electronics</option>
+          <option value="accessories">Accessories</option>
+        </select>
+
       </div>
-    </article>
 
-    <article class="item-card">
-      <div class="item-image">🎧</div>
-      <div class="item-details">
-        <span class="status lost">Lost</span>
-        <h3>Wireless Earphones</h3>
-        <p>Category: Electronics</p>
-        <p>Last seen in the cafeteria.</p>
+      <!-- Item Cards -->
+      <div class="items-container">
+
+        <article class="item-card" data-category="bags">
+
+          <div class="item-image" aria-hidden="true">🎒</div>
+
+          <div class="item-details">
+            <span class="status lost">Lost</span>
+            <h3>Blue College Bag</h3>
+            <p>Category: Bags</p>
+            <p>Last seen near the library.</p>
+          </div>
+
+        </article>
+
+        <article class="item-card" data-category="books">
+
+          <div class="item-image" aria-hidden="true">📚</div>
+
+          <div class="item-details">
+            <span class="status found">Found</span>
+            <h3>Engineering Textbook</h3>
+            <p>Category: Books</p>
+            <p>Found in the classroom.</p>
+          </div>
+
+        </article>
+
+        <article class="item-card" data-category="electronics">
+
+          <div class="item-image" aria-hidden="true">🎧</div>
+
+          <div class="item-details">
+            <span class="status lost">Lost</span>
+            <h3>Wireless Earphones</h3>
+            <p>Category: Electronics</p>
+            <p>Last seen in the cafeteria.</p>
+          </div>
+
+        </article>
+
       </div>
-    </article>
 
-  </div>
-</section>
-
-
-    <section id="report">
-      <h2>Report a Lost or Found Item</h2>
-      <p>Help someone find their missing belongings.</p>
     </section>
 
-    <section id="about">
-      <h2>About CampusFind</h2>
-      <p>CampusFind makes campus lost-and-found reporting easier.</p>
+    <!-- Report Item Section -->
+    <section id="report" class="report-section">
+
+      <div class="section-heading">
+        <h2>Report a Lost or Found Item</h2>
+        <p>Help someone find their missing belongings.</p>
+      </div>
+
     </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+
+      <div class="section-heading">
+        <h2>About CampusFind</h2>
+        <p>
+          CampusFind makes campus lost-and-found reporting easier.
+          Students can search for missing belongings and report
+          items they have found.
+        </p>
+      </div>
+
+    </section>
+
   </main>
 
+  <!-- Footer -->
   <footer>
     <p>&copy; 2026 CampusFind. All rights reserved.</p>
   </footer>
+
+  <!-- Connect TypeScript -->
+  <script type="module" src="/src/main.ts"></script>
 
 </body>
 </html>
