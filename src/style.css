@@ -568,3 +568,51 @@ section {
   outline: 2px solid #1e293b;
   outline-offset: 3px;
 }
+
+/* PR 09: Accessibility Improvements */
+
+/* Visible keyboard focus for interactive elements */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
+/* Smooth scrolling for navigation */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Improve text readability */
+body {
+  line-height: 1.6;
+}
+
+/* Make buttons easier to interact with */
+button,
+.btn {
+  min-height: 44px;
+}
+
+/* Clear hover feedback for navigation links */
+.nav-links a:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
