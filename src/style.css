@@ -310,3 +310,91 @@ footer {
   }
 }
 
+/* Global responsive improvements */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+section {
+  scroll-margin-top: 20px;
+}
+
+/* Tablet layout */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 16px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
+  .hero {
+    min-height: 420px;
+    padding: 55px 20px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .items-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  main > section:not(.hero) {
+    padding: 45px 20px;
+  }
+}
+
+/* Small mobile layout */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 14px 12px;
+  }
+
+  .nav-links {
+    gap: 10px 16px;
+  }
+
+  .hero {
+    min-height: 380px;
+    padding: 45px 16px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .items-container {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .item-image {
+    min-height: 120px;
+  }
+
+  .item-details {
+    padding: 16px;
+  }
+
+  main > section:not(.hero) {
+    padding: 35px 16px;
+  }
+
+  footer {
+    font-size: 13px;
+  }
+}
+
