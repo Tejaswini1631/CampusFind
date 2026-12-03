@@ -207,3 +207,106 @@ footer {
     text-align: center;
   }
 }
+
+/* Browse items section */
+.browse-section {
+  background: #ffffff;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  font-size: 30px;
+  color: #0f172a;
+}
+
+.section-heading p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+/* Items container */
+.items-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Individual item card */
+.item-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.item-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.item-image {
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eff6ff;
+  font-size: 65px;
+}
+
+.item-details {
+  padding: 20px;
+}
+
+.item-details h3 {
+  margin: 12px 0 8px;
+  color: #0f172a;
+}
+
+.item-details p {
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Status labels */
+.status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.lost {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.status.found {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+/* Responsive item cards */
+@media (max-width: 768px) {
+  .items-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .items-container {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 24px;
+  }
+}
+
